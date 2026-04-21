@@ -1,4 +1,10 @@
-## Hi there 👋
+# Hi, it's Altay here!
+
+Further details can be easily found on my webpage. **Visit: [altayaydin.com](https://altayaydin.com)**
+
+---
+
+*Last update: April 2026*
 
 <!--
 **altayaydin/altayaydin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
